@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "modeloAt01_S1_R2",
-    "slug": "modeloAt01_S1_R2",
+    "name": "loja",
+    "slug": "loja",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
