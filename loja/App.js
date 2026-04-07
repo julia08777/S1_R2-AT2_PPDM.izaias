@@ -12,18 +12,18 @@ export default function App() {
       <Stack.Navigator>
         <Stack.Screen 
           name="Home" 
-          component={Home} 
+          component={HomeScreen} 
           options={{ 
             title: 'Página Início' 
             }} 
           />
         <Stack.Screen 
           name="Produtos" 
-          component={Produtos} 
+          component={ProdutosScreen} 
           />
           <Stack.Screen 
           name="Contato" 
-          component={Contato} 
+          component={ContatoScreen} 
           />
       </Stack.Navigator>
     </NavigationContainer>

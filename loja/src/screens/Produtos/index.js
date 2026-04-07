@@ -4,7 +4,7 @@ import { View, Text, StyleSheet, ScrollView, Image, TouchableOpacity, Alert } fr
 const produtos = [
   { id: 1, nome: 'Bolsa Tote', preco: 250, pix: 200, img: 'https://corello.vtexassets.com/arquivos/ids/669495/0002157110_308_1-TOTE-BOLSO-BAG-CHAMR-VISTA.jpg?v=638575317133430000' },
   { id: 2, nome: 'Mochila Feminina', preco: 200, pix: 150, img: 'https://img.irroba.com.br/fit-in/600x600/filters:fill(fff):quality(80)/arieiaou/catalog/mochila-balada-cinto/mochila-caramelo-7.JPG' },
-  { id: 3, nome: 'Bolsa Tranversal', preco: 200, pix: 180, img: 'https://images.tcdn.com.br/img/img_prod/1297713/bolsa_transversal_feminina_jane_couro_legitimo_preta_113_4_cffed0316694559c7e9d8fd4fefee447.jpg' },
+  { id: 3, nome: 'Bolsa Transversal', preco: 200, pix: 180, img: 'https://images.tcdn.com.br/img/img_prod/1297713/bolsa_transversal_feminina_jane_couro_legitimo_preta_113_4_cffed0316694559c7e9d8fd4fefee447.jpg' },
   { id: 4, nome: 'Bolsa Clutch', preco: 150, pix: 120, img: 'https://constance.vtexassets.com/arquivos/ids/2381705-800-auto?v=638820447480600000&width=800&height=auto&aspect=true'},
   { id: 5, nome: 'Bolsa Jelly', preco: 419, pix: 390, img:'https://cdnimg.etiquetaunica.com.br/products/bolsa-furla-candy-satchel-jelly-azul-pavone-hlb1_249158.jpg'}
 ];

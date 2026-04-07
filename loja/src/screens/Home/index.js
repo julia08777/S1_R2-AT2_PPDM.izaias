@@ -21,9 +21,24 @@ export default function HomeScreen({ navigation }) {
   );
 }
 const styles = StyleSheet.create({
-  container: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 20, backgroundColor: '#f5f5f5' },
-  logo: { width: 120, height: 120, marginBottom: 20, borderRadius: 60 },
-  title: { fontSize: 24, fontWeight: 'bold', marginBottom: 10, color: '#333' },
-  description: { textAlign: 'center', marginBottom: 30, color: '#66666600' },
+  container: { flex: 1,
+  alignItems: 'center',
+  justifyContent: 'center',
+  padding: 20,
+  backgroundColor: '#f5f5f5' },
+ 
+  logo: { width: 120,
+  height: 120,
+  marginBottom: 20,
+  borderRadius: 60 },
+
+  title: { fontSize: 24,
+  fontWeight: 'bold',
+  marginBottom: 10,
+  color: '#333' },
+  
+  description: { textAlign: 'center',
+  marginBottom: 30, 
+  color: '#66666600' },
   buttonContainer: { width: '100%' }
 });
